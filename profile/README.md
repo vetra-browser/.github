@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/vetra-browser/.github/main/assets/logo.svg" width="96" height="96" alt="Vetra Logo" />
+  <img src="../assets/logo.svg" width="96" height="96" alt="Vetra Logo" />
 </p>
 
 <h1 align="center">Vetra</h1>
